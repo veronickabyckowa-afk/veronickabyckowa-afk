@@ -1,6 +1,6 @@
 # Veronika Bykova
 
-**AI Developer · LLM Evaluation · Automation**
+**AI Developer · Computer Vision · LLM Evaluation · Automation**
 
 I build practical tools for working with language models, evaluating AI-generated content, and automating repetitive workflows. My background combines data annotation, robotics engineering, and digital product development.
 
@@ -9,6 +9,14 @@ I build practical tools for working with language models, evaluating AI-generate
 ---
 
 ## Selected projects
+
+### Computer Vision for Analog Instrument Verification — Bachelor's thesis
+
+An automated metrology workstation for camera-based reading of analog electrical instruments, error calculation and draft verification reports. The 2026 thesis reports a **78.4% reduction in verification time** (870 s to 188 s) in a single-instrument study.
+
+**Python · OpenCV · NumPy · EasyOCR · PyQt6 · SQLite**
+
+[Engineering case study](projects/analog-gauge-vision.md) · Academic project (source code not published)
 
 ### Eval Desk — LLM Evaluation Platform
 
@@ -26,7 +34,7 @@ A document research tool for extracting text from PDF, DOCX and TXT files, ranki
 
 [Live demo](https://veronickabyckowa-afk.github.io/ai-document-assistant/) · [Source code](https://github.com/veronickabyckowa-afk/ai-document-assistant)
 
-Both projects include API documentation, automated backend tests and browser-only demos. They are personal portfolio projects developed with AI assistance; the public demos do not require API keys.
+Both web portfolio projects include API documentation, automated backend tests and browser-only demos. They are personal portfolio projects developed with AI assistance; the public demos do not require API keys.
 
 ---
 
