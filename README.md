@@ -34,7 +34,19 @@ A document research tool for extracting text from PDF, DOCX and TXT files, ranki
 
 [Live demo](https://veronickabyckowa-afk.github.io/ai-document-assistant/) · [Source code](https://github.com/veronickabyckowa-afk/ai-document-assistant)
 
-Both web portfolio projects include API documentation, automated backend tests and browser-only demos. They are personal portfolio projects developed with AI assistance; the public demos do not require API keys.
+The two AI projects include API documentation, automated backend tests and browser-only demos. They are personal portfolio projects developed with AI assistance; the public demos do not require API keys.
+
+### More portfolio projects
+
+| Project | Demonstration | Source |
+| --- | --- | --- |
+| 1C Stock Analytics — inventory and stock shortage analysis | [Browser demo](https://veronickabyckowa-afk.github.io/1c-stock-analytics/) | [Repository](https://github.com/veronickabyckowa-afk/1c-stock-analytics) |
+| 1C Finance Control — reconciliation and treasury | [Browser demo](https://veronickabyckowa-afk.github.io/1c-finance-control/) | [Repository](https://github.com/veronickabyckowa-afk/1c-finance-control) |
+| Operion — industrial operations workspace | [Browser demo](https://veronickabyckowa-afk.github.io/operion/) | [Repository](https://github.com/veronickabyckowa-afk/operion) |
+| KONTUR Estate — real estate platform | [Browser demo](https://veronickabyckowa-afk.github.io/kontur-estate/) | [Repository](https://github.com/veronickabyckowa-afk/kontur-estate) |
+| Bitrix24 Sales Operations — CRM analytics and task automation | [Pages demo (deployment pending)](https://veronickabyckowa-afk.github.io/bitrix24-sales-ops/) | [Repository](https://github.com/veronickabyckowa-afk/bitrix24-sales-ops) |
+
+Browser demos use synthetic data and do not run the full backend or require real CRM/ERP credentials.
 
 ---
 
